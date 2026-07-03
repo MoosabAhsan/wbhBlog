@@ -10,6 +10,15 @@
 		
 		
 		
+			<lastBuildDate>Fri, 03 Jul 2026 09:23:58 -0400</lastBuildDate>
+		
 			<atom:link href="//localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Failing The OSCP</title>
+				<link>//localhost:1313/ctfs/oscp1/</link>
+				<pubDate>Fri, 03 Jul 2026 09:23:58 -0400</pubDate>
+				<guid>//localhost:1313/ctfs/oscp1/</guid>
+				<description>&lt;h1 id=&#34;failing-at-the-final-hurdle&#34;&gt;Failing at the Final Hurdle&lt;/h1&gt;&#xA;&lt;p&gt;So I failed my OSCP exam. Well, not exactly fail thats perhaps too strong of a word. In order to pass the exam you need 70/100 points and I got 60, more accurate to say I just barely missed out on passing. It&amp;rsquo;s now been nearly a month and I have not done much thinking about it, I had been so laser focused for months that I decided to take a break and just try and relax a little. Now, I think I am finally ready to digest the experience so that I can start mentally preparing for the next attempt.&lt;/p&gt;</description>
+			</item>
 	</channel>
 </rss>
