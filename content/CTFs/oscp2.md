@@ -1,6 +1,6 @@
 +++
 date = '2026-12-01T09:23:58-04:00'
-draft = true
+draft = false
 title = 'Passing The OSCP'
 +++
 # Success At Last
