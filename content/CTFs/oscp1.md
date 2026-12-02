@@ -1,6 +1,6 @@
 +++
 date = '2026-07-03T09:23:58-04:00'
-draft = true
+draft = false
 title = 'Failing The OSCP'
 +++
 # Failing at the Final Hurdle
